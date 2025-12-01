@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Ajay Yadav — Profile</title>
+  <meta name="description" content="Official profile page for Ajay Yadav — follow on Instagram or contact via WhatsApp." />
+  <style>
+    :root{
+      --accent:#0095f6;
+      --bg:#fafafa;
+      --card:#ffffff;
+      --muted:#666;
+      --whats:#25D366;
+      --max-width:1000px;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial;background:var(--bg);color:#111}
+    header{background:var(--card);border-bottom:1px solid #e6e6e6;display:flex;align-items:center;justify-content:center;padding:14px 16px}
+    header .brand{font-weight:700;font-size:18px}
+    main{max-width:var(--max-width);margin:28px auto;padding:0 16px}
+
+    .profile{display:flex;gap:20px;align-items:center}
+    .avatar{width:140px;height:140px;border-radius:50%;background:#ddd;background-size:cover;background-position:center;flex:0 0 140px}
+    .info h1{margin:0;font-size:22px}
+    .info p{margin:6px 0;color:var(--muted)}
+
+    .actions{margin-top:12px;display:flex;flex-wrap:wrap;gap:10px}
+    .btn{display:inline-block;padding:10px 14px;border-radius:10px;text-decoration:none;font-weight:600}
+    .btn.primary{background:var(--accent);color:#fff}
+    .btn.ghost{background:transparent;border:1px solid #e6e6e6;color:#111}
+    .btn.whatsapp{background:var(--whats);color:#fff}
+
+    .bio-card{margin-top:20px;background:var(--card);padding:16px;border-radius:12px;border:1px solid #f0f0f0}
+
+    .grid{margin-top:22px;display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+    .tile{background:#e9e9e9;border-radius:10px;height:0;padding-bottom:100%;overflow:hidden}
+
+    footer{text-align:center;color:var(--muted);font-size:13px;margin:30px 0}
+
+    @media (max-width:720px){
+      .profile{flex-direction:column;align-items:center;text-align:center}
+      .avatar{width:120px;height:120px}
+      .grid{grid-template-columns:repeat(2,1fr)}
+    }
+
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">_ajay_ydv_1</div>
+  </header>
+
+  <main>
+    <section class="profile" aria-label="Profile">
+      <div class="avatar" id="avatar" style="background-image:url('PROFILE_PIC_URL')" aria-hidden="true"></div>
+
+      <div class="info">
+        <h1>Ajay Yadav</h1>
+        <p class="muted">Personal profile — content creator & photographer (replace this with your own bio).</p>
+
+        <div class="actions">
+          <a class="btn primary" href="https://www.instagram.com/_ajay_ydv_1" target="_blank" rel="noopener">Open Instagram</a>
+          <a class="btn ghost" href="https://www.instagram.com/_ajay_ydv_1/?follow" target="_blank" rel="noopener">Follow</a>
+          <a class="btn whatsapp" href="https://wa.me/9507918915" target="_blank" rel="noopener">Message on WhatsApp</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="bio-card" aria-label="About">
+      <strong>About</strong>
+      <p style="margin:8px 0 0;color:var(--muted)">This is a simple landing page for your Instagram. Replace the profile image and the bio text. The posts grid below is a placeholder — you can link images to individual posts or embed an Instagram feed widget if you want.</p>
+    </section>
+
+    <section class="grid" aria-label="Recent posts">
+      <div class="tile"></div>
+      <div class="tile"></div>
+      <div class="tile"></div>
+      <div class="tile"></div>
+      <div class="tile"></div>
+      <div class="tile"></div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div>Contact: <a href="https://wa.me/9507918915" target="_blank" rel="noopener">+91 95079 18915</a></div>
+    <div style="margin-top:8px">Made with ❤️</div>
+  </footer>
+
+</body>
+</html>
